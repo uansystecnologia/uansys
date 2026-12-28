@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uansys Tecnologia</title>
+<meta name="description" content="Uansys Tecnologia: desenvolvimento de sistemas, integrações e suporte para empresas.">
+<link rel="canonical" href="https://uansys.com.br/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Uansys Tecnologia">
+<meta property="og:description" content="Desenvolvimento de sistemas, integrações e suporte para empresas.">
+<meta property="og:url" content="https://uansys.com.br/">
+<meta name="theme-color" content="#12312b">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+:root { --verde: #12312b; --claro: #eef2ec; --amarelo: #f2b632; --texto: #3e544e; --linha: #c5d0c8; }
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; }
+body { font: 1.0625rem/1.6 "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; color: var(--texto); background: var(--claro); }
+.faixa { width: min(100% - 2.5rem, 70rem); margin-inline: auto; }
+a { color: inherit; text-underline-offset: .25em; }
+a:focus-visible { outline: 3px solid var(--amarelo); outline-offset: 4px; }
+h1, h2, h3 { line-height: 1.12; letter-spacing: -.02em; text-wrap: balance; }
+
+.topo { background: var(--verde); color: #d3dfd8; overflow: hidden; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-block: 1.5rem; }
+.marca { display: flex; align-items: center; gap: .6rem; color: #fff; font-size: 1.3rem; font-weight: 700; text-decoration: none; }
+.marca svg { width: 1.5rem; }
+nav { display: flex; gap: 1.5rem; }
+nav a { text-decoration: none; padding-block: .5rem; }
+nav a:hover { text-decoration: underline; }
+.abertura { display: grid; grid-template-columns: 1.25fr 1fr; gap: 3rem; align-items: end; padding-top: 5rem; }
+.abertura > div { padding-bottom: 6rem; }
+h1 { color: #fff; font-size: clamp(2.4rem, 5.4vw, 4.25rem); }
+.abertura p { font-size: 1.2rem; max-width: 34rem; margin: 1.5rem 0 2rem; }
+.botao { display: inline-block; background: var(--amarelo); color: var(--verde); font-weight: 700; text-decoration: none; padding: .85rem 1.5rem; border-radius: 4px; }
+.botao:hover { background: #ffca55; }
+.desenho { width: 100%; display: block; align-self: end; }
+
+section { padding-block: 5rem; }
+h2 { color: var(--verde); font-size: clamp(1.75rem, 3.2vw, 2.5rem); margin-bottom: 2.5rem; }
+.servicos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; }
+.servicos article { border-top: 3px solid var(--verde); padding-top: 1.25rem; }
+h3 { color: var(--verde); font-size: 1.3rem; margin-bottom: .6rem; }
+.empresa { background: #fff; }
+.empresa h2 { margin-bottom: 1.5rem; }
+dl > div { display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; padding-block: 1rem; border-bottom: 1px solid var(--linha); }
+dt { color: var(--texto); }
+dd { color: var(--verde); font-weight: 600; overflow-wrap: anywhere; }
+footer { padding-block: 2rem; font-size: .95rem; }
+
+@media (max-width: 46rem) {
+  .abertura { grid-template-columns: 1fr; gap: 0; padding-top: 3rem; }
+  .abertura > div { padding-bottom: 3rem; }
+  .desenho { width: 70%; justify-self: end; }
+  .servicos { grid-template-columns: 1fr; }
+  section { padding-block: 3.5rem; }
+  nav { gap: 1rem; }
+  dl > div { grid-template-columns: 1fr; gap: 0; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<div class="topo">
+  <header class="faixa">
+    <a class="marca" href="/">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2v10a7 7 0 0 0 14 0V2" fill="none" stroke="#f2b632" stroke-width="5"/></svg>
+      Uansys
+    </a>
+    <nav aria-label="Principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#empresa">Empresa</a>
+    </nav>
+  </header>
+  <main class="faixa abertura">
+    <div>
+      <h1>Sistemas sob medida para a sua empresa</h1>
+      <p>A Uansys Tecnologia desenvolve, integra e mantém os sistemas que apoiam o dia a dia do seu negócio.</p>
+      <a class="botao" href="#servicos">Ver serviços</a>
+    </div>
+    <svg class="desenho" viewBox="0 0 400 380" aria-hidden="true" fill="none" stroke-width="22">
+      <path d="M21 0v190a179 179 0 0 0 358 0V0" stroke="#24493f"/>
+      <path d="M61 0v190a139 139 0 0 0 278 0V0" stroke="#3b6a5c"/>
+      <path d="M101 0v190a99 99 0 0 0 198 0V0" stroke="#7fa595"/>
+      <path d="M141 0v190a59 59 0 0 0 118 0V0" stroke="#f2b632"/>
+    </svg>
+  </main>
+</div>
+
+<section id="servicos">
+  <div class="faixa">
+    <h2>O que fazemos</h2>
+    <div class="servicos">
+      <article>
+        <h3>Desenvolvimento</h3>
+        <p>Sites, sistemas web e ferramentas internas feitos para o jeito como a sua equipe trabalha.</p>
+      </article>
+      <article>
+        <h3>Integração</h3>
+        <p>Conexão entre os sistemas que você já usa, para os dados circularem sem redigitação.</p>
+      </article>
+      <article>
+        <h3>Suporte</h3>
+        <p>Manutenção, correções e melhorias para o sistema acompanhar as mudanças da empresa.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="empresa" class="empresa">
+  <div class="faixa">
+    <h2>Dados da empresa</h2>
+    <dl>
+      <div><dt>Nome</dt><dd>UANSYS TECNOLOGIA</dd></div>
+      <div><dt>CNPJ</dt><dd>70.849.986/0001-54</dd></div>
+      <div><dt>Site</dt><dd><a href="https://uansys.com.br/">uansys.com.br</a></dd></div>
+      <!-- Contato: preencha e descomente
+      <div><dt>E-mail</dt><dd><a href="mailto:EMAIL">EMAIL</a></dd></div>
+      <div><dt>WhatsApp</dt><dd><a href="https://wa.me/55DDDNUMERO">(DDD) NUMERO</a></dd></div>
+      -->
+    </dl>
+  </div>
+</section>
+
+<footer class="faixa">© 2026 Uansys Tecnologia</footer>
+</body>
+</html>
