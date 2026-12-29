@@ -8,33 +8,19 @@
 <link rel="canonical" href="https://uansys.com.br/privacidade.html">
 <meta name="theme-color" content="#0a2850">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<style>
-* { box-sizing: border-box; margin: 0; }
-body { font: 1.0625rem/1.65 "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; color: #43546b; background: #fff; }
-.faixa { width: min(100% - 2.5rem, 46rem); margin-inline: auto; }
-a { color: #0a2850; text-underline-offset: .25em; }
-a:focus-visible { outline: 3px solid #ff6a00; outline-offset: 4px; }
-header, footer { background: #0a2850; color: #cbd8e8; padding-block: 1.5rem; }
-header .faixa { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
-header a, footer a { color: inherit; }
-.marca { display: flex; align-items: center; gap: .6rem; color: #fff; font-size: 1.3rem; font-weight: 700; text-decoration: none; }
-.marca svg { width: 1.5rem; }
-main { padding-block: 4rem; }
-h1, h2 { color: #0a2850; line-height: 1.15; letter-spacing: -.02em; text-wrap: balance; }
-h1 { font-size: clamp(2rem, 5vw, 2.75rem); margin-bottom: .5rem; }
-h2 { font-size: 1.35rem; margin: 2.5rem 0 .6rem; }
-p + p, p + ul { margin-top: .8rem; }
-ul { padding-left: 1.25rem; }
-li { margin-bottom: .35rem; }
-footer { font-size: .95rem; }
-</style>
+<link rel="preload" href="fonts/onest.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-<header><div class="faixa">
-  <a class="marca" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2v10a7 7 0 0 0 14 0V2" fill="none" stroke="#ff6a00" stroke-width="5"/></svg>Uansys</a>
-  <a href="./">Voltar ao site</a>
-</div></header>
-<main class="faixa">
+<header class="barra">
+  <div class="faixa">
+    <a class="marca" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2v10a7 7 0 0 0 14 0V2" fill="none" stroke="#ff6a00" stroke-width="5"/></svg>Uansys</a>
+    <nav aria-label="Principal"><a href="./#4loc">4loc</a><a href="./#4count">4count</a><a href="./#seguranca">Segurança</a><a href="./#empresa">Empresa</a></nav>
+    <a class="botao menor" href="mailto:contato@uansys.com.br">Fale conosco</a>
+    <details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="./#4loc">4loc</a><a href="./#4count">4count</a><a href="./#seguranca">Segurança</a><a href="./#empresa">Empresa</a><a href="mailto:contato@uansys.com.br">Fale conosco</a></nav></details>
+  </div>
+</header>
+<main class="faixa politica">
   <h1>Política de Privacidade</h1>
   <p>Atualizada em 28 de dezembro de 2026</p>
 
@@ -85,6 +71,16 @@ footer { font-size: .95rem; }
   <h2>9. Mudanças nesta política</h2>
   <p>A versão em vigor é sempre a publicada nesta página, com a data no topo.</p>
 </main>
-<footer><div class="faixa">© 2026 Uansys Tecnologia</div></footer>
+<footer class="rodape">
+  <div class="faixa">
+    <div class="colunas">
+      <div><a class="marca" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2v10a7 7 0 0 0 14 0V2" fill="none" stroke="#ff6a00" stroke-width="5"/></svg>Uansys</a><p>Sistemas SaaS para empresas.</p></div>
+      <div><h2>Produtos</h2><ul><li><a href="./#4loc">4loc</a></li><li><a href="./#4count">4count</a></li></ul></div>
+      <div><h2>Empresa</h2><ul><li><a href="./#empresa">Sobre</a></li><li><a href="./#seguranca">Segurança</a></li><li><a href="privacidade.html">Política de Privacidade</a></li></ul></div>
+      <div><h2>Contato</h2><ul><li><a href="mailto:contato@uansys.com.br">E-mail</a></li><li><a href="https://www.instagram.com/uansystecnologia">Instagram</a></li></ul></div>
+    </div>
+    <div class="final"><span>© 2026 Uansys Tecnologia</span><span>CNPJ 70.849.986/0001-54</span></div>
+  </div>
+</footer>
 </body>
 </html>

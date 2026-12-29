@@ -11,122 +11,61 @@
 <meta property="og:title" content="Uansys Tecnologia">
 <meta property="og:description" content="Sistemas SaaS para empresas. Conheça o 4loc e o 4count.">
 <meta property="og:url" content="https://uansys.com.br/">
+<meta property="og:image" content="https://uansys.com.br/img/compartilhar.png">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0a2850">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<style>
-:root { --azul: #0a2850; --claro: #edf2f8; --laranja: #ff6a00; --texto: #43546b; --linha: #c6d2e1; }
-* { box-sizing: border-box; margin: 0; }
-html { scroll-behavior: smooth; }
-body { font: 1.0625rem/1.6 "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; color: var(--texto); background: #fff; }
-.faixa { width: min(100% - 2.5rem, 70rem); margin-inline: auto; }
-a { color: inherit; text-underline-offset: .25em; }
-a:focus-visible { outline: 3px solid var(--laranja); outline-offset: 4px; }
-h1, h2, h3 { line-height: 1.12; letter-spacing: -.02em; text-wrap: balance; }
-h2 { color: var(--azul); font-size: clamp(1.75rem, 3.2vw, 2.5rem); }
-h3 { color: var(--azul); font-size: 1.15rem; letter-spacing: -.01em; margin-bottom: .35rem; }
-section { padding-block: 5.5rem; }
-
-.topo { background: var(--azul); color: #cbd8e8; overflow: hidden; }
-header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-block: 1.5rem; }
-.marca { display: flex; align-items: center; gap: .6rem; color: #fff; font-size: 1.3rem; font-weight: 700; text-decoration: none; }
-.marca svg { width: 1.5rem; }
-nav { display: flex; gap: 1.5rem; }
-nav a { text-decoration: none; padding-block: .5rem; }
-nav a:hover { text-decoration: underline; }
-.abertura { display: grid; grid-template-columns: 1.25fr 1fr; gap: 3rem; align-items: end; padding-top: 5rem; }
-.abertura > div { padding-bottom: 6rem; }
-h1 { color: #fff; font-size: clamp(2.3rem, 5vw, 4rem); }
-.abertura p { font-size: 1.2rem; max-width: 34rem; margin: 1.5rem 0 2rem; }
-.botao { display: inline-block; background: var(--laranja); color: #071c39; font-weight: 700; text-decoration: none; padding: .85rem 1.5rem; border-radius: 4px; }
-.botao:hover { background: #ff8630; }
-.desenho { width: 100%; display: block; }
-
-.estado { display: inline-block; border: 1px solid var(--linha); border-radius: 4px; padding: .15rem .6rem; font-size: .9rem; color: var(--azul); background: #fff; }
-.intro { display: grid; grid-template-columns: 1fr 1.25fr; gap: 4rem; align-items: center; }
-.intro img { width: 100%; max-width: 25rem; height: auto; display: block; }
-.intro h2 { margin: 1rem 0; }
-.intro p { font-size: 1.125rem; }
-.modulos { list-style: none; padding: 0; margin-top: 4rem; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.25rem 2.5rem; }
-.modulos li { border-top: 2px solid var(--azul); padding-top: 1rem; }
-
-.count { background: var(--claro); }
-.count .faixa { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
-.nome { color: var(--azul); font-size: 2.25rem; font-weight: 800; letter-spacing: -.03em; line-height: 1; margin-bottom: 1rem; }
-.nome b { color: #d95300; }
-.count h2 { margin: 1rem 0; }
-.passos { padding: 0; list-style: none; counter-reset: p; }
-.passos li { counter-increment: p; position: relative; padding: 0 0 2rem 4rem; }
-.passos li::before { content: counter(p); position: absolute; left: 0; top: 0; z-index: 1; width: 2.5rem; height: 2.5rem; border-radius: 50%; display: grid; place-items: center; background: var(--azul); color: #fff; font-weight: 700; }
-.passos li:not(:last-child)::after { content: ""; position: absolute; left: 1.2rem; top: 2.5rem; bottom: 0; width: 2px; background: var(--linha); }
-.passos li:last-child { padding-bottom: 0; }
-
-.empresa .faixa { display: grid; grid-template-columns: 1fr 1.25fr; gap: 4rem; align-items: start; }
-.empresa h2 { margin-bottom: 1rem; }
-dl > div { display: grid; grid-template-columns: 7rem 1fr; gap: 1rem; padding-block: 1rem; border-bottom: 1px solid var(--linha); }
-dd { color: var(--azul); font-weight: 600; overflow-wrap: anywhere; }
-footer { background: var(--azul); color: #cbd8e8; padding-block: 2rem; font-size: .95rem; }
-.rodape { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; }
-
-@media (max-width: 52rem) {
-  section { padding-block: 3.75rem; }
-  .abertura, .intro, .count .faixa, .empresa .faixa { grid-template-columns: 1fr; gap: 2.5rem; }
-  .abertura { gap: 0; padding-top: 3rem; }
-  .abertura > div { padding-bottom: 3rem; }
-  .desenho { width: 70%; justify-self: end; }
-  .intro img { max-width: 16rem; }
-  .modulos { grid-template-columns: 1fr; gap: 1.75rem; margin-top: 2.5rem; }
-  nav { gap: 1rem; }
-}
-@media (max-width: 26rem) { dl > div { grid-template-columns: 1fr; gap: 0; } }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-</style>
+<link rel="preload" href="fonts/onest.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-<div class="topo">
-  <header class="faixa">
-    <a class="marca" href="./">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2v10a7 7 0 0 0 14 0V2" fill="none" stroke="#ff6a00" stroke-width="5"/></svg>
-      Uansys
-    </a>
-    <nav aria-label="Principal">
-      <a href="#4loc">4loc</a>
-      <a href="#4count">4count</a>
-      <a href="#empresa">Empresa</a>
-    </nav>
-  </header>
-  <div class="faixa abertura">
-    <div>
-      <h1>Sistemas SaaS feitos para a rotina de cada setor</h1>
-      <p>A Uansys desenvolve software online para empresas. Começamos pelas locadoras de impressoras e equipamentos de TI, com o 4loc.</p>
-      <a class="botao" href="#4loc">Conhecer o 4loc</a>
-    </div>
-    <svg class="desenho" viewBox="0 0 400 380" aria-hidden="true" fill="none" stroke-width="22">
-      <path d="M21 0v190a179 179 0 0 0 358 0V0" stroke="#173b6b"/>
-      <path d="M61 0v190a139 139 0 0 0 278 0V0" stroke="#2a62a5"/>
-      <path d="M101 0v190a99 99 0 0 0 198 0V0" stroke="#7aaad8"/>
-      <path d="M141 0v190a59 59 0 0 0 118 0V0" stroke="#ff6a00"/>
-    </svg>
-  </div>
-</div>
-
-<main>
-<section id="4loc">
+<header class="barra">
   <div class="faixa">
-    <div class="intro">
-      <img src="img/4loc.png" width="825" height="302" alt="4loc, locação inteligente">
-      <div>
-        <span class="estado">Em desenvolvimento</span>
-        <h2>A gestão da locadora em um só sistema</h2>
-        <p>O 4loc acompanha o equipamento alugado do contrato à cobrança. Atende impressoras, computadores, notebooks, monitores, celulares, nobreaks e equipamentos de rede.</p>
+    <a class="marca" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2v10a7 7 0 0 0 14 0V2" fill="none" stroke="#ff6a00" stroke-width="5"/></svg>Uansys</a>
+    <nav aria-label="Principal"><a href="#4loc">4loc</a><a href="#4count">4count</a><a href="#seguranca">Segurança</a><a href="#empresa">Empresa</a></nav>
+    <a class="botao menor" href="mailto:contato@uansys.com.br">Fale conosco</a>
+    <details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="#4loc">4loc</a><a href="#4count">4count</a><a href="#seguranca">Segurança</a><a href="#empresa">Empresa</a><a href="mailto:contato@uansys.com.br">Fale conosco</a></nav></details>
+  </div>
+</header>
+<main>
+<section class="abertura">
+  <svg class="arcos" viewBox="0 0 400 380" aria-hidden="true" fill="none" stroke-width="22"><path d="M21 0v190a179 179 0 0 0 358 0V0" stroke="#0f315f"/><path d="M61 0v190a139 139 0 0 0 278 0V0" stroke="#143b70"/><path d="M101 0v190a99 99 0 0 0 198 0V0" stroke="#1d4d87"/><path d="M141 0v190a59 59 0 0 0 118 0V0" stroke="#ff6a00"/></svg>
+  <div class="faixa">
+    <h1>Sistemas SaaS para a rotina da sua empresa</h1>
+    <p class="lead">A Uansys desenvolve software online para setores específicos. Começamos pelas locadoras de impressoras e equipamentos de TI, com o 4loc.</p>
+    <div class="acoes"><a class="botao" href="#4loc">Conhecer o 4loc</a><a class="botao contorno" href="mailto:contato@uansys.com.br">Fale conosco</a></div>
+    <div class="tela" role="img" aria-label="Tela ilustrativa do 4loc: fechamento mensal com páginas impressas, excedentes e valor de cada contrato">
+      <div class="lateral"><img src="img/4loc.png" width="825" height="302" alt="">
+        <ul><li>Painel</li><li>Contratos</li><li>Equipamentos</li><li>Chamados</li><li class="ativo">Fechamento</li><li>Financeiro</li></ul></div>
+      <div class="painel">
+        <div class="painel-topo"><b>Fechamento de novembro</b><span class="pilula">Calculado</span></div>
+        <div class="resumo"><div>Total a faturar<b>R$ 3.473,20</b></div><div>Excedente<b>2.290 págs.</b></div><div class="opcional">Contratos<b>4</b></div></div>
+        <table>
+          <tr><th>Cliente</th><th class="num opcional">Franquia</th><th class="num opcional">Impressas</th><th class="num">Excedente</th><th class="num">Valor</th></tr>
+          <tr><td>Clínica Vida Plena</td><td class="num opcional">5.000</td><td class="num opcional">5.840</td><td class="num">840</td><td class="num">R$ 717,20</td></tr>
+          <tr><td>Escola Horizonte</td><td class="num opcional">12.000</td><td class="num opcional">11.310</td><td class="num">0</td><td class="num">R$ 1.280,00</td></tr>
+          <tr><td>Construtora Alicerce</td><td class="num opcional">8.000</td><td class="num opcional">9.450</td><td class="num">1.450</td><td class="num">R$ 1.056,00</td></tr>
+          <tr><td>Contabilidade Sigma</td><td class="num opcional">3.000</td><td class="num opcional">2.275</td><td class="num">0</td><td class="num">R$ 420,00</td></tr>
+        </table>
       </div>
     </div>
+    <p class="legenda">Tela ilustrativa, com dados fictícios.</p>
+  </div>
+</section>
+
+<section id="4loc">
+  <div class="faixa">
+    <div class="produto">
+      <div><img src="img/4loc.png" width="825" height="302" alt="4loc, locação inteligente"><h2>A gestão da locadora em um só sistema</h2></div>
+      <div><p class="lead">O 4loc acompanha o equipamento alugado do contrato à cobrança. Atende impressoras, computadores, notebooks, monitores, celulares, nobreaks e equipamentos de rede.</p><br><span class="selo">Em desenvolvimento</span></div>
+    </div>
     <ul class="modulos">
-      <li><h3>Contratos e franquias</h3><p>Franquias em preto e branco e em cores, vários equipamentos por contrato, aditivos e reajuste por índice.</p></li>
-      <li><h3>Fechamento mensal</h3><p>Cálculo do excedente de cada franquia e faturas geradas em lote.</p></li>
-      <li><h3>Notas e cobrança</h3><p>NFS-e, PIX e boleto emitidos a partir da fatura.</p></li>
-      <li><h3>Chamados e estoque</h3><p>Atendimento com prazo, manutenção preventiva e controle de peças e suprimentos.</p></li>
-      <li><h3>Portal do cliente</h3><p>O cliente abre chamados pelo QR Code do equipamento e pede suprimentos.</p></li>
-      <li><h3>Rentabilidade</h3><p>Receita menos os custos de equipamento, consumíveis e manutenção, contrato por contrato.</p></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6v18h12V7zM14 3v4h4M9 12h6M9 16h6"/></svg><h3>Contratos e franquias</h3><p>Franquias em preto e branco e em cores, vários equipamentos por contrato, aditivos e reajuste por índice.</p></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16M9 15l2 2 4-4"/></svg><h3>Fechamento mensal</h3><p>Cálculo do excedente de cada franquia e faturas geradas em lote.</p></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3v18l3-2 2 2 2-2 2 2 2-2 3 2V3zM9 8h6M9 12h6"/></svg><h3>Notas e cobrança</h3><p>NFS-e, PIX e boleto emitidos a partir da fatura.</p></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 6.5a4 4 0 0 0-5 5L4 17l3 3 5.500-5.500a4 4 0 0 0 5-5L15 12l-3-3z"/></svg><h3>Chamados e estoque</h3><p>Atendimento com prazo, manutenção preventiva e controle de peças e suprimentos.</p></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><h3>Portal do cliente</h3><p>O cliente abre chamados pelo QR Code do equipamento e pede suprimentos.</p></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16h16M8 15l4-4 3 3 5-6"/></svg><h3>Rentabilidade</h3><p>Receita menos os custos de equipamento, consumíveis e manutenção, contrato por contrato.</p></li>
     </ul>
   </div>
 </section>
@@ -135,24 +74,44 @@ footer { background: var(--azul); color: #cbd8e8; padding-block: 2rem; font-size
   <div class="faixa">
     <div>
       <p class="nome"><b>4</b>count</p>
-      <span class="estado">Parte do 4loc</span>
       <h2>As impressoras do cliente à vista, sem visita</h2>
-      <p>O 4count monitora pela rede as impressoras instaladas em cada cliente e mostra a situação delas dentro do 4loc.</p>
+      <p class="lead">Parte do 4loc, o 4count monitora pela rede as impressoras instaladas em cada cliente.</p>
+      <ol class="passos">
+        <li><div><h3>Instale o agente</h3><p>Ele roda em um computador na rede do cliente.</p></div></li>
+        <li><div><h3>O agente consulta as impressoras</h3><p>Lê contadores de páginas, nível de toner e alertas.</p></div></li>
+        <li><div><h3>Acompanhe pelo 4loc</h3><p>Sua equipe vê quais estão online e quais precisam de atenção.</p></div></li>
+      </ol>
     </div>
-    <ol class="passos">
-      <li><h3>Instale o agente</h3><p>Ele roda em um computador na rede do cliente.</p></li>
-      <li><h3>O agente consulta as impressoras</h3><p>Lê contadores de páginas, nível de toner e alertas dos equipamentos em rede.</p></li>
-      <li><h3>Acompanhe pelo 4loc</h3><p>Sua equipe vê quais impressoras estão online e quais precisam de atenção.</p></li>
-    </ol>
+    <div>
+      <div class="tela" role="img" aria-label="Tela ilustrativa do 4count: três impressoras com contador, situação e nível de toner"><div class="painel">
+      <div class="painel-topo"><b>Escola Horizonte</b><span>3 impressoras</span></div>
+      <div class="impressora"><div><span><b>Recepção</b><br>48.210 páginas</span><span class="pilula ">Online</span></div>
+        <div class="toner"><i style="--c:#1f2937;--n:72%"></i><i style="--c:#0097c4;--n:64%"></i><i style="--c:#d0267b;--n:58%"></i><i style="--c:#e6b400;--n:81%"></i></div></div>
+      <div class="impressora"><div><span><b>Financeiro</b><br>31.975 páginas</span><span class="pilula aviso">Toner baixo</span></div>
+        <div class="toner"><i style="--c:#1f2937;--n:8%"></i><i style="--c:#0097c4;--n:46%"></i><i style="--c:#d0267b;--n:39%"></i><i style="--c:#e6b400;--n:52%"></i></div></div>
+      <div class="impressora"><div><span><b>Secretaria</b><br>15.402 páginas</span><span class="pilula neutra">Offline</span></div>
+        <div class="toner"><i style="--c:#1f2937;--n:55%"></i><i style="--c:#0097c4;--n:70%"></i><i style="--c:#d0267b;--n:66%"></i><i style="--c:#e6b400;--n:61%"></i></div></div>
+      </div></div>
+      <p class="legenda">Tela ilustrativa, com dados fictícios.</p>
+    </div>
+  </div>
+</section>
+
+<section id="seguranca" class="seguranca">
+  <div class="faixa">
+    <div><h2>Segurança desde o projeto</h2><p class="lead">O 4loc guarda contratos, faturas e dados de clientes. Por isso, estes controles já fazem parte do sistema.</p></div>
+    <ul class="itens">
+      <li><h3>Dados separados por empresa</h3><p>Cada locadora acessa somente os próprios dados.</p></li>
+      <li><h3>Verificação em duas etapas</h3><p>Uma camada a mais de proteção no login.</p></li>
+      <li><h3>Perfis de acesso</h3><p>Cada pessoa vê o que precisa para o seu trabalho.</p></li>
+      <li><h3>Trilha de auditoria</h3><p>Ações sensíveis ficam registradas, com data e autoria.</p></li>
+    </ul>
   </div>
 </section>
 
 <section id="empresa" class="empresa">
   <div class="faixa">
-    <div>
-      <h2>Sobre a Uansys</h2>
-      <p>Somos uma empresa de tecnologia dedicada a produtos SaaS. O 4loc é o primeiro, e outros virão com o tempo.</p>
-    </div>
+    <div><h2>Fale com a Uansys</h2><p class="lead">Somos uma empresa de tecnologia de Curitiba dedicada a produtos SaaS. O 4loc é o primeiro, e outros virão com o tempo.</p><a class="botao" href="mailto:contato@uansys.com.br">Enviar e-mail</a></div>
     <dl>
       <div><dt>Nome</dt><dd>UANSYS TECNOLOGIA</dd></div>
       <div><dt>CNPJ</dt><dd>70.849.986/0001-54</dd></div>
@@ -164,7 +123,21 @@ footer { background: var(--azul); color: #cbd8e8; padding-block: 2rem; font-size
   </div>
 </section>
 </main>
-
-<footer><div class="faixa rodape"><span>© 2026 Uansys Tecnologia</span><a href="privacidade.html">Política de Privacidade</a></div></footer>
+<footer class="rodape">
+  <div class="faixa">
+    <div class="colunas">
+      <div><a class="marca" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2v10a7 7 0 0 0 14 0V2" fill="none" stroke="#ff6a00" stroke-width="5"/></svg>Uansys</a><p>Sistemas SaaS para empresas.</p></div>
+      <div><h2>Produtos</h2><ul><li><a href="#4loc">4loc</a></li><li><a href="#4count">4count</a></li></ul></div>
+      <div><h2>Empresa</h2><ul><li><a href="#empresa">Sobre</a></li><li><a href="#seguranca">Segurança</a></li><li><a href="privacidade.html">Política de Privacidade</a></li></ul></div>
+      <div><h2>Contato</h2><ul><li><a href="mailto:contato@uansys.com.br">E-mail</a></li><li><a href="https://www.instagram.com/uansystecnologia">Instagram</a></li></ul></div>
+    </div>
+    <div class="final"><span>© 2026 Uansys Tecnologia</span><span>CNPJ 70.849.986/0001-54</span></div>
+  </div>
+</footer>
+<script>
+// Fecha o menu do celular ao escolher uma seção
+const menu = document.querySelector('.menu');
+menu.addEventListener('click', e => { if (e.target.closest('a')) menu.open = false; });
+</script>
 </body>
 </html>
