@@ -107,6 +107,24 @@ dl > div { display: grid; grid-template-columns: 7.5rem 1fr; gap: 1rem; padding-
 dl > div:last-child { border-bottom: 1px solid var(--linha); }
 dd { color: var(--azul); font-weight: 550; overflow-wrap: anywhere; }
 
+/* Páginas de produto */
+.mais { margin-top: 2rem; font-weight: 600; }
+.mais a { color: var(--medio); }
+.count .mais a { color: #fff; }
+.trilha { font-size: 1rem; margin-bottom: 1.5rem; }
+.abertura h1.longo { font-size: clamp(2.2rem, 5vw, 3.75rem); max-width: 19ch; }
+.abertura.curta { padding-bottom: 5.5rem; }
+.abertura.curta::after { display: none; }
+.h3 { font-size: 1.125rem; letter-spacing: -.01em; line-height: 1.3; }
+.dupla { display: grid; grid-template-columns: 1fr 1.1fr; gap: 5rem; align-items: center; }
+.lista { margin-top: 2rem; }
+.lista li { padding-block: 1.1rem; border-top: 1px solid var(--linha); }
+.sem-margem { margin-top: 0; }
+.faq details { border-top: 1px solid var(--linha); }
+.faq details:last-child { border-bottom: 1px solid var(--linha); }
+.faq summary { cursor: pointer; padding-block: 1.1rem; color: var(--azul); font-weight: 600; }
+.faq p { padding-bottom: 1.25rem; max-width: 40rem; }
+
 /* Rodapé */
 .rodape { background: var(--noite); color: #b4c5da; padding-block: 4rem 2rem; font-size: 1rem; }
 .colunas { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 2.5rem; }
@@ -138,7 +156,7 @@ dd { color: var(--azul); font-weight: 550; overflow-wrap: anywhere; }
   .arcos { opacity: .35; width: 26rem; right: -9rem; }
   .abertura .tela { grid-template-columns: 1fr; margin-top: 3rem; }
   .lateral { display: none; }
-  .produto, .count .faixa, .seguranca .faixa, .empresa .faixa { grid-template-columns: 1fr; gap: 2.5rem; }
+  .dupla, .produto, .count .faixa, .seguranca .faixa, .empresa .faixa { grid-template-columns: 1fr; gap: 2.5rem; }
   .modulos { grid-template-columns: 1fr 1fr; margin-top: 2.5rem; }
   .colunas { grid-template-columns: 1fr 1fr; }
 }

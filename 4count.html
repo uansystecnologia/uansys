@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4count: monitoramento de impressoras em rede para locadoras</title>
+<meta name="description" content="Monitore pela rede as impressoras instaladas nos clientes: contadores de páginas, nível de toner, alertas e situação online. O 4count é parte do 4loc.">
+<link rel="canonical" href="https://uansys.com.br/4count.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Uansys Tecnologia">
+<meta property="og:title" content="4count: monitoramento de impressoras em rede para locadoras">
+<meta property="og:description" content="Monitore pela rede as impressoras instaladas nos clientes: contadores de páginas, nível de toner, alertas e situação online. O 4count é parte do 4loc.">
+<meta property="og:url" content="https://uansys.com.br/4count.html">
+<meta property="og:image" content="https://uansys.com.br/img/compartilhar.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a2850">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/onest.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css?v=2">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://uansys.com.br/#organizacao",
+   "name": "Uansys Tecnologia",
+   "legalName": "UANSYS TECNOLOGIA",
+   "taxID": "70.849.986/0001-54",
+   "url": "https://uansys.com.br/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://uansys.com.br/apple-touch-icon.png",
+    "width": 180,
+    "height": 180
+   },
+   "image": "https://uansys.com.br/img/compartilhar.png",
+   "description": "Empresa de tecnologia que desenvolve sistemas SaaS para empresas.",
+   "email": "contato@uansys.com.br",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua Visconde do Rio Branco, 1488, conj. 909, 9º andar, Centro",
+    "addressLocality": "Curitiba",
+    "addressRegion": "PR",
+    "postalCode": "80420-210",
+    "addressCountry": "BR"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "email": "contato@uansys.com.br",
+    "availableLanguage": "pt-BR"
+   },
+   "sameAs": [
+    "https://www.instagram.com/uansystecnologia"
+   ],
+   "areaServed": {
+    "@type": "Country",
+    "name": "Brasil"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://uansys.com.br/#site",
+   "url": "https://uansys.com.br/",
+   "name": "Uansys Tecnologia",
+   "inLanguage": "pt-BR",
+   "publisher": {
+    "@id": "https://uansys.com.br/#organizacao"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://uansys.com.br/4count.html#pagina",
+   "url": "https://uansys.com.br/4count.html",
+   "name": "4count: monitoramento de impressoras em rede para locadoras",
+   "inLanguage": "pt-BR",
+   "isPartOf": {
+    "@id": "https://uansys.com.br/#site"
+   },
+   "mainEntity": {
+    "@id": "https://uansys.com.br/#app-4count"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Início",
+     "item": "https://uansys.com.br/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "4count",
+     "item": "https://uansys.com.br/4count.html"
+    }
+   ]
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://uansys.com.br/#app-4loc",
+   "name": "4loc",
+   "url": "https://uansys.com.br/4loc.html",
+   "applicationCategory": "BusinessApplication",
+   "description": "Gestão para locadoras de impressoras e equipamentos de TI, do contrato à cobrança. Em desenvolvimento.",
+   "publisher": {
+    "@id": "https://uansys.com.br/#organizacao"
+   },
+   "operatingSystem": "Web"
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://uansys.com.br/#app-4count",
+   "name": "4count",
+   "url": "https://uansys.com.br/4count.html",
+   "applicationCategory": "BusinessApplication",
+   "description": "Parte do 4loc que monitora pela rede as impressoras instaladas nos clientes da locadora.",
+   "publisher": {
+    "@id": "https://uansys.com.br/#organizacao"
+   },
+   "isPartOf": {
+    "@id": "https://uansys.com.br/#app-4loc"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://uansys.com.br/4count.html#perguntas",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "O 4count funciona com impressora ligada por USB?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Não. Ele monitora impressoras conectadas à rede."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Preciso instalar algo em cada impressora?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Não. O agente é instalado em um computador da rede do cliente e consulta as impressoras a partir dele."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Um cliente com vários endereços pode ser monitorado?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim. Cada endereço é cadastrado como um local, com um agente próprio."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "O 4count é vendido separado?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "O 4count é parte do 4loc, o sistema de gestão para locadoras da Uansys."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="barra">
+  <div class="faixa">
+    <a class="marca" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2v10a7 7 0 0 0 14 0V2" fill="none" stroke="#ff6a00" stroke-width="5"/></svg>Uansys</a>
+    <nav aria-label="Principal"><a href="4loc.html">4loc</a><a href="4count.html">4count</a><a href="./#seguranca">Segurança</a><a href="./#empresa">Empresa</a></nav>
+    <a class="botao menor" href="mailto:contato@uansys.com.br">Fale conosco</a>
+    <details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="4loc.html">4loc</a><a href="4count.html">4count</a><a href="./#seguranca">Segurança</a><a href="./#empresa">Empresa</a><a href="mailto:contato@uansys.com.br">Fale conosco</a></nav></details>
+  </div>
+</header>
+<main>
+<section class="abertura curta">
+  <div class="faixa">
+    <nav class="trilha" aria-label="Você está em"><a href="./">Início</a> / 4count</nav>
+    <h1 class="longo">Monitoramento de impressoras em rede</h1>
+    <p class="lead">O 4count lê contadores de páginas, nível de toner e alertas das impressoras instaladas nos clientes da locadora. Ele é parte do 4loc e está em desenvolvimento.</p>
+    <div class="acoes"><a class="botao" href="mailto:contato@uansys.com.br?subject=4count">Falar sobre o 4count</a></div>
+  </div>
+</section>
+<section>
+  <div class="faixa dupla">
+    <div>
+      <h2>O que você acompanha</h2>
+      <ul class="lista">
+        <li><h3>Contador de páginas</h3><p>Total, em preto e branco e em cores, quando a impressora informa.</p></li>
+        <li><h3>Nível de toner</h3><p>Preto, ciano, magenta e amarelo, com destaque para os que estão acabando.</p></li>
+        <li><h3>Situação e alertas</h3><p>Quais impressoras estão online ou offline e os avisos que elas emitem.</p></li>
+      </ul>
+    </div>
+    <div>
+      <div class="tela" role="img" aria-label="Tela ilustrativa do 4count: três impressoras com contador, situação e nível de toner"><div class="painel">
+      <div class="painel-topo"><b>Escola Horizonte</b><span>3 impressoras</span></div>
+      <div class="impressora"><div><span><b>Recepção</b><br>48.210 páginas</span><span class="pilula ">Online</span></div>
+        <div class="toner"><i style="--c:#1f2937;--n:72%"></i><i style="--c:#0097c4;--n:64%"></i><i style="--c:#d0267b;--n:58%"></i><i style="--c:#e6b400;--n:81%"></i></div></div>
+      <div class="impressora"><div><span><b>Financeiro</b><br>31.975 páginas</span><span class="pilula aviso">Toner baixo</span></div>
+        <div class="toner"><i style="--c:#1f2937;--n:8%"></i><i style="--c:#0097c4;--n:46%"></i><i style="--c:#d0267b;--n:39%"></i><i style="--c:#e6b400;--n:52%"></i></div></div>
+      <div class="impressora"><div><span><b>Secretaria</b><br>15.402 páginas</span><span class="pilula neutra">Offline</span></div>
+        <div class="toner"><i style="--c:#1f2937;--n:55%"></i><i style="--c:#0097c4;--n:70%"></i><i style="--c:#d0267b;--n:66%"></i><i style="--c:#e6b400;--n:61%"></i></div></div>
+      </div></div>
+      <p class="legenda">Tela ilustrativa, com dados fictícios.</p>
+    </div>
+  </div>
+</section>
+<section class="count">
+  <div class="faixa">
+    <h2>Como o 4count funciona</h2>
+    <ol class="passos sem-margem">
+      <li><div><h3>Cadastre o local do cliente</h3><p>Cada endereço do cliente tem sua própria configuração de rede.</p></div></li>
+      <li><div><h3>Instale o agente</h3><p>Ele roda em um computador na rede do cliente.</p></div></li>
+      <li><div><h3>O agente consulta as impressoras</h3><p>A leitura usa SNMP, protocolo comum em impressoras de rede.</p></div></li>
+      <li><div><h3>Acompanhe pelo 4loc</h3><p>Sua equipe vê a situação do parque sem visitar o cliente.</p></div></li>
+    </ol>
+  </div>
+</section>
+<section class="seguranca">
+  <div class="faixa">
+    <h2>Perguntas frequentes</h2>
+    <div class="faq">
+      <details><summary>O 4count funciona com impressora ligada por USB?</summary><p>Não. Ele monitora impressoras conectadas à rede.</p></details>
+      <details><summary>Preciso instalar algo em cada impressora?</summary><p>Não. O agente é instalado em um computador da rede do cliente e consulta as impressoras a partir dele.</p></details>
+      <details><summary>Um cliente com vários endereços pode ser monitorado?</summary><p>Sim. Cada endereço é cadastrado como um local, com um agente próprio.</p></details>
+      <details><summary>O 4count é vendido separado?</summary><p>O 4count é parte do 4loc, o sistema de gestão para locadoras da Uansys.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="rodape">
+  <div class="faixa">
+    <div class="colunas">
+      <div><a class="marca" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2v10a7 7 0 0 0 14 0V2" fill="none" stroke="#ff6a00" stroke-width="5"/></svg>Uansys</a><p>Sistemas SaaS para empresas.</p></div>
+      <div><h2>Produtos</h2><ul><li><a href="4loc.html">4loc</a></li><li><a href="4count.html">4count</a></li></ul></div>
+      <div><h2>Empresa</h2><ul><li><a href="sobre.html">Sobre</a></li><li><a href="./#seguranca">Segurança</a></li><li><a href="privacidade.html">Política de Privacidade</a></li></ul></div>
+      <div><h2>Contato</h2><ul><li><a href="contato.html">Fale conosco</a></li><li><a href="mailto:contato@uansys.com.br">E-mail</a></li><li><a href="https://www.instagram.com/uansystecnologia">Instagram</a></li></ul></div>
+    </div>
+    <div class="final"><span>© 2026 Uansys Tecnologia</span><span>CNPJ 70.849.986/0001-54</span></div>
+  </div>
+</footer>
+</body>
+</html>

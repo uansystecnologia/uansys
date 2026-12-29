@@ -40,6 +40,8 @@ Parte do 4loc, o 4count monitora pela rede as impressoras instaladas em cada cli
 
 ## Páginas
 
+- [4loc](https://uansys.com.br/4loc.html)
+- [4count](https://uansys.com.br/4count.html)
 - [Sobre](https://uansys.com.br/sobre.html)
 - [Contato](https://uansys.com.br/contato.html)
 - [Política de Privacidade](https://uansys.com.br/privacidade.html)
