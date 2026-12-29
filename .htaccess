@@ -16,6 +16,6 @@ RewriteRule ^(index\.html)?$ index.md [L]
 <IfModule mod_headers.c>
 <FilesMatch "^index\.(html|md)$">
 Header merge Vary Accept
-Header set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\", </sitemap.xml>; rel=\"sitemap\""
+Header set Link "</llms.txt>; rel=describedby, </index.md>; rel=alternate, </sitemap.xml>; rel=sitemap"
 </FilesMatch>
 </IfModule>
