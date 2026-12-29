@@ -1,0 +1,13 @@
+# Uansys Tecnologia
+
+> Empresa de tecnologia de Curitiba/PR que desenvolve sistemas SaaS. O primeiro produto é o 4loc, gestão para locadoras de impressoras e equipamentos de TI, em desenvolvimento.
+
+O 4count é parte do 4loc e monitora pela rede as impressoras instaladas nos clientes da locadora.
+
+## Páginas
+
+- [Resumo do site em Markdown](https://uansys.com.br/index.md): empresa, produtos, segurança e contato
+- [Página inicial](https://uansys.com.br/): apresentação da Uansys, do 4loc e do 4count
+- [Sobre](https://uansys.com.br/sobre.html): a empresa e seus produtos
+- [Contato](https://uansys.com.br/contato.html): e-mail, Instagram e endereço
+- [Política de Privacidade](https://uansys.com.br/privacidade.html): tratamento de dados pessoais conforme a LGPD

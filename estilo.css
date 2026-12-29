@@ -123,7 +123,7 @@ dd { color: var(--azul); font-weight: 550; overflow-wrap: anywhere; }
 .politica p + p, .politica p + ul, .politica ul + p { margin-top: .8rem; }
 .politica ul { list-style: disc; padding-left: 1.25rem; }
 .politica li { margin-bottom: .35rem; }
-.politica a, .politica strong { color: var(--azul); }
+.politica a:not(.botao), .politica strong { color: var(--azul); }
 
 @media (max-width: 60rem) {
   section { padding-block: 4.5rem; }

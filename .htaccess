@@ -1,0 +1,21 @@
+# Não expor o repositório nem arquivos internos
+RedirectMatch 404 "/\.git"
+RedirectMatch 404 "^/(README\.md|LICENSE)$"
+
+AddDefaultCharset utf-8
+AddType text/markdown .md
+AddCharset utf-8 .md .txt .xml
+
+# Entrega a versão em Markdown quando o cliente pede text/markdown
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+RewriteRule ^(index\.html)?$ index.md [L]
+</IfModule>
+
+<IfModule mod_headers.c>
+<FilesMatch "^index\.(html|md)$">
+Header merge Vary Accept
+Header set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\", </sitemap.xml>; rel=\"sitemap\""
+</FilesMatch>
+</IfModule>
