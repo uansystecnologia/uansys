@@ -4,7 +4,7 @@ A Uansys desenvolve software online (SaaS) para setores específicos. Começamos
 
 ## 4loc: a gestão da locadora em um só sistema
 
-Situação: em desenvolvimento.
+Situação: disponível, com teste grátis em https://4loc.com.br.
 
 O 4loc acompanha o equipamento alugado do contrato à cobrança. Atende impressoras, computadores, notebooks, monitores, celulares, nobreaks e equipamentos de rede.
 
